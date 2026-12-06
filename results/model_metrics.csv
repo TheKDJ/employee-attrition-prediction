@@ -1,0 +1,3 @@
+model,best_params,cv_roc_auc,test_roc_auc,precision,recall,f1
+Logistic Regression,{'C': 0.1},0.831,0.812,0.381,0.681,0.489
+Random Forest,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 500}",0.809,0.792,0.485,0.34,0.4

@@ -1,0 +1,6 @@
+,value
+rows,1470
+columns,35
+missing_values,0
+attrition_rate,0.1612
+constant_columns,"EmployeeCount, Over18, StandardHours"

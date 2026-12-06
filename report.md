@@ -20,6 +20,12 @@ Full table: `results/model_metrics.csv`
 Logistic Regression had the better AUC and found 68% of the employees who left. Random Forest was more precise but missed most leavers. The cross-validation and test scores are close, so the models are not badly overfit.
 
 4. **What worked / what did not** - e.g., class imbalance, recall vs. precision trade-off, Random Forest not beating Logistic Regression.
+
+5. **Strongest predictors**
+
+![Top predictors](results/top_predictors.png)
+
+OverTime was by far the strongest predictor, followed by JobSatisfaction, StockOptionLevel, MaritalStatus, and EnvironmentSatisfaction.
    
 6. **What I learned about working with an AI coding agent.**
 We switched from ChatGPT, which was in our proposal, to Claude. Claude wrote the exploration and modeling code, the requirements file, and the templates, and walked us through creating and uploading the GitHub repo. It was useful for getting a complete, reproducible project structure quickly. We still had to check its work ourselves: we confirmed the dataset file was the original CSV, uploaded and verified the files, edited the README and AI log with our own information, and made sure we understood what each script does. We learned that an AI agent saves a lot of time, but we are responsible for understanding the code and checking the results.

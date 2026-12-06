@@ -2,7 +2,7 @@
 
 FIN410 Data Mining & Machine Learning, Project 2
 
-**Team:** Valeria Gonzalez (add NJIT email; add any teammates here)
+**Team:** Kendrick Moreira (Kjm73@njit.edu) Valeria Gonzalez (Vg4485@njit.edu)
 
 ## Problem
 Predict whether an employee will leave (Attrition = Yes) from HR data, and identify the strongest predictors.

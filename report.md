@@ -1,10 +1,10 @@
-# Report: Predicting Employee Attrition (max 4 pages)
+# Report: Predicting Employee Attrition
 
 1. **Problem & data** -We wanted to predict whether an employee will leave a company, because turnover is costly and disrupts teams. We used the IBM HR Analytics Employee Attrition dataset from Kaggle, which has 1,470 employees and 35 columns. About 16% of employees left, so the data is imbalanced.
    
 2. **Approach** - Before modeling, we dropped columns that couldn't help predict anything, like the employee ID and columns with the same value for everyone. We kept 80% of the employees for training and set aside 20% for testing. Numeric columns were scaled, and text columns were converted into numbers with one-hot encoding. We then trained two models, Logistic Regression and Random Forest, and tuned their settings using 5-fold cross-validation. Because far fewer employees left than stayed, we gave the models balanced class weights. We also fixed the random seeds so anyone can rerun our code and get the same results.
    
-3.. **Results** 
+3. **Results** 
 | Model | Best settings | CV ROC-AUC | Test ROC-AUC | Precision | Recall | F1 |
 |---|---|---|---|---|---|---|
 | Logistic Regression | C = 0.1 | 0.831 | 0.812 | 0.381 | 0.681 | 0.489 |

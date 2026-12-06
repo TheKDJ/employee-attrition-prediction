@@ -10,6 +10,8 @@
 | Logistic Regression | C = 0.1 | 0.831 | 0.812 | 0.381 | 0.681 | 0.489 |
 | Random Forest | 500 trees, no max depth, min leaf = 1 | 0.809 | 0.792 | 0.485 | 0.340 | 0.400 |
 
+Logistic Regression correctly flagged 32 of the 47 employees who left but also raised 52 false alarms, while Random Forest caught only 16 with 17 false alarms.
+
 Full table: `results/model_metrics.csv`
 
 ![ROC curves](results/roc_curves.png)

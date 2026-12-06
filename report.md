@@ -6,15 +6,18 @@ _Write this in your own words. Suggested sections:_
    
 2. **Approach** - Before modeling, we dropped columns that couldn't help predict anything, like the employee ID and columns with the same value for everyone. We kept 80% of the employees for training and set aside 20% for testing. Numeric columns were scaled, and text columns were converted into numbers with one-hot encoding. We then trained two models, Logistic Regression and Random Forest, and tuned their settings using 5-fold cross-validation. Because far fewer employees left than stayed, we gave the models balanced class weights. We also fixed the random seeds so anyone can rerun our code and get the same results.
    
-3.. **Results** | Model | Best settings | CV ROC-AUC | Test ROC-AUC | Precision | Recall | F1 |
+3.. **Results** 
+| Model | Best settings | CV ROC-AUC | Test ROC-AUC | Precision | Recall | F1 |
 |---|---|---|---|---|---|---|
 | Logistic Regression | C = 0.1 | 0.831 | 0.812 | 0.381 | 0.681 | 0.489 |
 | Random Forest | 500 trees, no max depth, min leaf = 1 | 0.809 | 0.792 | 0.485 | 0.340 | 0.400 |
 
 Full table: `results/model_metrics.csv`
 
-Logistic Regression had the better AUC and found 68% of the employees who
-left. Random Forest was more precise but missed most leavers.
+![ROC curves](results/roc_curves.png)
+![Confusion matrices](results/confusion_matrices.png)
+
+Logistic Regression had the better AUC and found 68% of the employees who left. Random Forest was more precise but missed most leavers. The cross-validation and test scores are close, so the models are not badly overfit.
 
 4. **What worked / what did not** - e.g., class imbalance, recall vs. precision trade-off, Random Forest not beating Logistic Regression.
    

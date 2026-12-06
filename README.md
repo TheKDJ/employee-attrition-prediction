@@ -32,8 +32,8 @@ Top predictor: OverTime, followed by JobSatisfaction, StockOptionLevel, MaritalS
 ## How to reproduce
 Python 3.12.3 (tested).
 ```bash
-git clone <this repo URL>
-cd <repo folder>
+git clone https://github.com/MuffinMan132/employee-attrition-prediction.git
+cd employee-attrition-prediction
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt

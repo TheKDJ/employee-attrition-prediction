@@ -1,16 +1,18 @@
-# AI-agent log (ChatGPT / Claude)
-
-Fill this in with YOUR own words. Required by the assignment.
+# AI-agent log (Claude)
 
 ## Prompts I gave the agent
-1. (paste prompt)
-2. (paste prompt)
+1. I described our project (predicting employee attrition) and shared our approved slides and the assignment requirements.
+2. I asked for step-by-step help creating the GitHub repo and uploading the files.
 
 ## What the agent produced
-(short note)
+Step-by-step guidance on the GitHub repository, including exactly what files and folders the assignment requires.
+The code for data exploration and modeling.
+requirements.txt and templates for the README, report, and this log.
 
 ## What I kept
-(short note)
+I kept the project structure, the scripts, requirements.txt, and the templates.
 
 ## What I fixed by hand
-(short note: bugs, leakage, wrong assumptions, etc.)
+I edited the README with our team info, and fixed things myself when something went wrong during setup and upload. 
+Checked that all files and folders uploaded to the right places before committing.
+When something went wrong during setup or upload, I troubleshot it and fixed it myself.

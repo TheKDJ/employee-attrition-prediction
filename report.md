@@ -19,7 +19,7 @@ Full table: `results/model_metrics.csv`
 
 Logistic Regression had the better AUC and found 68% of the employees who left. Random Forest was more precise but missed most leavers. The cross-validation and test scores are close, so the models are not badly overfit.
 
-4. **What worked / what did not** -
+4. **What worked / What did not** -
    
 Logistic Regression worked better than Random Forest. It had a higher AUC (0.81 vs 0.79) and caught 68% of the employees who left, while Random Forest caught only 34%. The simpler model may have done better because the dataset is small (1,470 employees) and the Random Forest may have overfit.
 

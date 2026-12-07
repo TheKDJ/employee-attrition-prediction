@@ -4,7 +4,7 @@
    
 2. **Approach** - Before training our models, we cleaned and prepared the dataset by removing columns that did not provide useful information for predicting employee attrition, such as employee IDs and columns with constant values. We then split the dataset into 80% for training and 20% for testing. Numerical variables were scaled, while categorical variables were converted into a numerical format using one-hot encoding so the models could process them. We trained two machine-learning models, Logistic Regression and Random Forest, and used 5-fold cross-validation to find the best hyperparameter settings. Since the dataset was imbalanced, we applied balanced class weights to give more importance to employees who left the company. Lastly, we set fixed random seeds to ensure our results were consistent and reproducible whenever the code was run again.
    
-3. **Results** 
+3. **Results** - 
 | Model | Best settings | CV ROC-AUC | Test ROC-AUC | Precision | Recall | F1 |
 |---|---|---|---|---|---|---|
 | Logistic Regression | C = 0.1 | 0.831 | 0.812 | 0.381 | 0.681 | 0.489 |
@@ -25,7 +25,7 @@ Logistic Regression performed better than Random Forest, achieving a higher AUC 
 
 One of the main challenges we faced was class imbalance, since only about 16% of employees left the company. Although using balanced class weights helped improve recall, Logistic Regression still had a relatively low precision of 38%. This means that many employees who were predicted to leave actually stayed with the company. Because of this limitation, the model would be more useful as an early warning tool for HR departments rather than a tool for making final decisions about employees. Another limitation is that we used a synthetic dataset, meaning our findings may not fully reflect employee behavior in real-world companies.
 
-5. **Strongest Predictors**
+5. **Strongest Predictors** - 
 
 ![Top predictors](results/top_predictors.png)
 

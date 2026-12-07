@@ -14,6 +14,4 @@ Templates for the README, project report, and AI-agent log.
 We decided to keep the project structure, Python scripts, requirements file, and documentation templates because they provided an organized foundation for our project and helped us meet the repeatability requirements. We also used the guidance provided by Claude throughout the development process.
 
 ## What We fixed by hand
-We edited the README with our team info, and fixed things ourselves when something went wrong during setup and upload. 
-Checked that all files and folders uploaded to the right places before committing.
-When something went wrong during setup or upload, we troubleshot it and fixed it.
+We updated the README with our team information and specific details about our project. We also confirmed that we were using the original IBM HR Analytics CSV dataset and manually checked that all files and folders were uploaded to the correct locations before committing them to GitHub. Whenever we encountered issues during the repository setup or upload process, we worked through them and made the necessary corrections. Lastly, we reviewed the AI-generated code to ensure we understood the purpose of each script and how it contributed to the overall project.

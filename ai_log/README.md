@@ -1,6 +1,6 @@
 # AI-agent log (Claude)
 
-## Prompts we gave the agent
+## Prompts We Gave The Agent
 1. We introduced our project on predicting employee attrition and provided Claude with our approved proposal slides and the assignment requirements.
 2. We asked for step-by-step guidance on developing the project, creating the GitHub repository, and organizing and uploading the required files.
    

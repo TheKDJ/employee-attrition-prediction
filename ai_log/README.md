@@ -5,10 +5,7 @@
 2. We asked for step-by-step guidance on developing the project, creating the GitHub repository, and organizing and uploading the required files.
    
 ## What the agent produced
-Step-by-step guidance on setting up the GitHub repository and organizing the files and folders according to the assignment requirements.
-Python code for data exploration, preprocessing, model training, and evaluation.
-A requirements.txt file containing the necessary Python libraries and their versions.
-Templates for the README, project report, and AI-agent log.
+Claude provided step-by-step guidance on setting up our GitHub repository and organizing the files and folders to meet the assignment requirements. It also generated the Python code needed for data exploration, preprocessing, model training, and evaluation. In addition, Claude created the requirements.txt file, which included the necessary Python libraries and their specific versions to ensure reproducibility. Lastly, it provided templates for the README, project report, and AI-agent log, which helped us organize and document our work throughout the project.
 
 ## What We kept
 We decided to keep the project structure, Python scripts, requirements file, and documentation templates because they provided an organized foundation for our project and helped us meet the repeatability requirements. We also used the guidance provided by Claude throughout the development process.

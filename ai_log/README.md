@@ -15,4 +15,4 @@ We kept the project structure, the scripts, requirements.txt, and the templates.
 ## What I fixed by hand
 We edited the README with our team info, and fixed things ourselves when something went wrong during setup and upload. 
 Checked that all files and folders uploaded to the right places before committing.
-When something went wrong during setup or upload, I troubleshot it and fixed it myself.
+When something went wrong during setup or upload, we troubleshot it and fixed it.

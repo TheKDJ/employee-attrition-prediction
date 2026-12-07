@@ -25,13 +25,13 @@ Logistic Regression performed better than Random Forest, achieving a higher AUC 
 
 One of the main challenges we faced was class imbalance, since only about 16% of employees left the company. Although using balanced class weights helped improve recall, Logistic Regression still had a relatively low precision of 38%. This means that many employees who were predicted to leave actually stayed with the company. Because of this limitation, the model would be more useful as an early warning tool for HR departments rather than a tool for making final decisions about employees. Another limitation is that we used a synthetic dataset, meaning our findings may not fully reflect employee behavior in real-world companies.
 
-5. **Strongest predictors**
+5. **Strongest Predictors**
 
 ![Top predictors](results/top_predictors.png)
 
 OverTime was by far the strongest predictor, followed by JobSatisfaction, StockOptionLevel, MaritalStatus, and EnvironmentSatisfaction.
    
-6. **What we learned about working with an AI coding agent.**
+6. **What We Learned About Working With An AI Coding Agent.**
 Although we originally planned to use ChatGPT in our proposal, we decided to switch to Claude during the development of our project. Claude helped us generate the code for data exploration and modeling, create the requirements file and project templates, and guided us through setting up and uploading our GitHub repository. Using an AI coding agent made the process more efficient and helped us build an organized and reproducible project. However, we still had to review and verify its work ourselves. This included confirming that we were using the original CSV dataset, uploading and checking the files, editing the README and AI-agent log with our own information, and making sure we understood the purpose of each script.
 
 One of the most valuable things we learned from this experience is that AI can save a significant amount of time, but it should not replace our own understanding or critical thinking. Even though Claude helped generate the code, it was still our responsibility to understand how the models worked, verify the results, and make sure the project met all the requirements. This project and experience showed us how AI can be a useful tool in data mining and machine learning when combined with human judgment and oversight.

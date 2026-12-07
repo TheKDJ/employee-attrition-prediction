@@ -1,7 +1,7 @@
 # AI-agent log (Claude)
 
-## Prompts I gave the agent
-1. I described our project (predicting employee attrition) and shared our approved slides and the assignment requirements.
+## Prompts we gave the agent
+1. We described our project (predicting employee attrition) and shared our approved slides and the assignment requirements.
 2. I asked for step-by-step help creating the GitHub repo and uploading the files.
 
 ## What the agent produced

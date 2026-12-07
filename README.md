@@ -27,7 +27,7 @@ Predict whether an employee will leave (Attrition = Yes) from HR data, and ident
 | Logistic Regression | 0.812 | 0.381 | 0.681 | 0.489 |
 | Random Forest | 0.792 | 0.485 | 0.340 | 0.400 |
 
-Top predictor: OverTime, followed by JobSatisfaction, StockOptionLevel, MaritalStatus, EnvironmentSatisfaction. Full tables and figures are in `results/`.
+Top predictor: OverTime, followed by JobSatisfaction, StockOptionLevel, MaritalStatus, EnvironmentSatisfaction. Full tables and figures can be found in `results/`.
 
 ## How to reproduce
 Python 3.12.3 (tested).

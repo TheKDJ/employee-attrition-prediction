@@ -29,7 +29,7 @@ Predict whether an employee will leave (Attrition = Yes) from HR data, and ident
 
 Top predictor: OverTime, followed by JobSatisfaction, StockOptionLevel, MaritalStatus, EnvironmentSatisfaction. Full tables and figures can be found in `results/`.
 
-## How to reproduce
+## How To Reproduce
 Python 3.12.3 (tested).
 ```bash
 git clone https://github.com/TheKDJ/employee-attrition-prediction.git

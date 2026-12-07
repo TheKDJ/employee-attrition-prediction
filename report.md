@@ -21,9 +21,9 @@ Logistic Regression had the better AUC and found 68% of the employees who left. 
 
 4. **What worked / What did not** -
    
-Logistic Regression worked better than Random Forest. It had a higher AUC (0.81 vs 0.79) and caught 68% of the employees who left, while Random Forest caught only 34%. The simpler model may have done better because the dataset is small (1,470 employees) and the Random Forest may have overfit.
+Logistic Regression performed better than Random Forest, achieving a higher AUC score of 0.81 compared to 0.79. It also correctly identified 68% of the employees who left the company, while Random Forest identified only 34%. One possible reason why Logistic Regression performed better is the relatively small dataset of 1,470 employees. Random Forest is a more complex model and may have overfit the training data, making it less effective when predicting unseen data.
 
-The main difficulty was class imbalance: only about 16% of employees left. We used balanced class weights, which helped recall, but precision stayed low (38% for Logistic Regression), so many employees flagged as likely to leave actually stayed. This means the model is better as a warning tool for HR to review than as a final decision. We also used a synthetic dataset, so the results may not match a real company.
+One of the main challenges we faced was class imbalance, since only about 16% of employees left the company. Although using balanced class weights helped improve recall, Logistic Regression still had a relatively low precision of 38%. This means that many employees who were predicted to leave actually stayed with the company. Because of this limitation, the model would be more useful as an early warning tool for HR departments rather than a tool for making final decisions about employees. Another limitation is that we used a synthetic dataset, meaning our findings may not fully reflect employee behavior in real-world companies.
 
 5. **Strongest predictors**
 
@@ -31,5 +31,7 @@ The main difficulty was class imbalance: only about 16% of employees left. We us
 
 OverTime was by far the strongest predictor, followed by JobSatisfaction, StockOptionLevel, MaritalStatus, and EnvironmentSatisfaction.
    
-6. **What I learned about working with an AI coding agent.**
-We switched from ChatGPT, which was in our proposal, to Claude. Claude wrote the exploration and modeling code, the requirements file, and the templates, and walked us through creating and uploading the GitHub repo. It was useful for getting a complete, reproducible project structure quickly. We still had to check its work ourselves: we confirmed the dataset file was the original CSV, uploaded and verified the files, edited the README and AI log with our own information, and made sure we understood what each script does. We learned that an AI agent saves a lot of time, but we are responsible for understanding the code and checking the results.
+6. **What we learned about working with an AI coding agent.**
+Although we originally planned to use ChatGPT in our proposal, we decided to switch to Claude during the development of our project. Claude helped us generate the code for data exploration and modeling, create the requirements file and project templates, and guided us through setting up and uploading our GitHub repository. Using an AI coding agent made the process more efficient and helped us build an organized and reproducible project. However, we still had to review and verify its work ourselves. This included confirming that we were using the original CSV dataset, uploading and checking the files, editing the README and AI-agent log with our own information, and making sure we understood the purpose of each script.
+
+One of the most valuable things I learned from this experience is that AI can save a significant amount of time, but it should not replace our own understanding or critical thinking. Even though Claude helped generate the code, it was still our responsibility to understand how the models worked, verify the results, and make sure the project met all the requirements. This experience showed me how AI can be a useful tool in data mining and machine learning when combined with human judgment and oversight.

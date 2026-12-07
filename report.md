@@ -31,7 +31,7 @@ One of the main challenges we faced was class imbalance, since only about 16% of
 
 OverTime was by far the strongest predictor, followed by JobSatisfaction, StockOptionLevel, MaritalStatus, and EnvironmentSatisfaction.
    
-6. **What We Learned About Working With An AI Coding Agent.**
+6. **What We Learned About Working With An AI Coding Agent** -
 
 Although we originally planned to use ChatGPT in our proposal, we decided to switch to Claude during the development of our project. Claude helped us generate the code for data exploration and modeling, create the requirements file and project templates, and guided us through setting up and uploading our GitHub repository. Using an AI coding agent made the process more efficient and helped us build an organized and reproducible project. However, we still had to review and verify its work ourselves. This included confirming that we were using the original CSV dataset, uploading and checking the files, editing the README and AI-agent log with our own information, and making sure we understood the purpose of each script.
 

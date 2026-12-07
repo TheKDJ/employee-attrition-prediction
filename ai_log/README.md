@@ -4,7 +4,7 @@
 1. We introduced our project on predicting employee attrition and provided Claude with our approved proposal slides and the assignment requirements.
 2. We asked for step-by-step guidance on developing the project, creating the GitHub repository, and organizing and uploading the required files.
    
-## What the agent produced
+## What The Agent Produced
 Claude provided step-by-step guidance on setting up our GitHub repository and organizing the files and folders to meet the assignment requirements. It also generated the Python code needed for data exploration, preprocessing, model training, and evaluation. In addition, Claude created the requirements.txt file, which included the necessary Python libraries and their specific versions to ensure reproducibility. Lastly, it provided templates for the README, project report, and AI-agent log, which helped us organize and document our work throughout the project.
 
 ## What We kept

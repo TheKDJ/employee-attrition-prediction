@@ -42,7 +42,7 @@ python run_all.py --quick        # smaller grids, a few seconds
 ```
 No API keys are needed. All paths are relative and all random seeds are fixed (42).
 
-## Repo contents
+## Repo Contents
 - `run_all.py`: single entry point
 - `src/01_explore.py`, `src/02_train_evaluate.py`, `src/config.py`
 - `data/`: dataset

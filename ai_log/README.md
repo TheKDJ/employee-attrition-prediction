@@ -1,4 +1,4 @@
-# AI-agent log (Claude)
+# AI-Agent Log (Claude)
 
 ## Prompts We Gave The Agent
 1. We introduced our project on predicting employee attrition and provided Claude with our approved proposal slides and the assignment requirements.
